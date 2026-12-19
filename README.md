@@ -10,4 +10,4 @@ O FEP original (2025) reescrito técnica por técnica para os modelos de setembr
 - `capa/capa.png` — capa oficial 1280×720
 - `PLANO-FEP2026.md` — diagnóstico do FEP original, triagem em quatro baldes, de-para e esqueleto
 
-Publicado em https://linnoff88-dev.github.io/arckhe-fep2026/FEP2026/ · Curso original: https://linnoff88-dev.github.io/arckhe-fep2026/FEP/ · Curso irmão (mapa das cinco eras): https://linnoff88-dev.github.io/arckhe-fep2026/FEP-AGI/
+Publicado em https://linnoff88-dev.github.io/arckhe-fep2026/guia/FEP2026/ · Curso original: https://linnoff88-dev.github.io/arckhe-fep2026/guia/FEP/ · Curso irmão (mapa das cinco eras): https://linnoff88-dev.github.io/arckhe-fep2026/guia/FEP-AGI/
